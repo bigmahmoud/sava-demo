@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سافا — كافيه ومطعم في المشاية، المنصورة</title>
+<meta name="description" content="كافيه ومطعم سافا، شارع الجمهورية، المشاية، المنصورة. بيتزا وساندوتشات ومشروبات، يوميًا من ٩:٠٠ صباحًا حتى ١١:٣٠ مساءً.">
+<meta name="theme-color" content="#14100e">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/almarai-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="#top">
+      <span class="wordmark__name">سافا</span>
+      <span class="wordmark__sub">كافيه ومطعم</span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#menu">المنيو</a>
+      <a href="#place">المكان</a>
+    </nav>
+    <button class="btn btn--sm" type="button" data-demo aria-disabled="true">اطلب على واتساب</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 class="hero__name">سافا</h1>
+        <p class="hero__lead">كافيه ومطعم في المشاية، على كورنيش النيل. بيتزا، ساندوتشات، ومشروبات.</p>
+
+        <dl class="hero__facts">
+          <div>
+            <dt>المواعيد</dt>
+            <dd>يوميًا ٩:٠٠ ص – ١١:٣٠ م</dd>
+          </div>
+          <div>
+            <dt>المكان</dt>
+            <dd>شارع الجمهورية، المشاية</dd>
+          </div>
+        </dl>
+
+        <div class="hero__actions">
+          <button class="btn" type="button" data-demo aria-describedby="cta-note">اطلب على واتساب</button>
+          <a class="link-underline" href="#menu">شوف المنيو</a>
+        </div>
+        <p class="note" id="cta-note">زر تجريبي غير شغّال — مفيش رقم حقيقي وراه.</p>
+      </div>
+
+      <figure class="hero__media">
+        <img src="assets/img/terrace.jpg" width="940" height="752" fetchpriority="high"
+             alt="تراس سافا على كورنيش النيل: كراسي وترابيزات، وشبابيك بتطل على النيل والمنصورة.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="صور من المكان">
+    <div class="wrap strip__grid">
+      <figure>
+        <img src="assets/img/food-pizza.jpg" width="760" height="950"
+             alt="بيتزا على لوح خشب على ترابيزة في سافا.">
+      </figure>
+      <figure>
+        <img src="assets/img/drinks.jpg" width="760" height="950"
+             alt="كوب لاتيه وكوب شوكولاتة على ترابيزة زجاج سافا.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="menu__head">
+        <h2>المنيو</h2>
+        <p class="menu__note">المنيو الكامل بالأسعار قريبًا.</p>
+      </div>
+
+      <ul class="cats">
+        <li class="cat"><span class="cat__name">بيتزا</span></li>
+        <li class="cat"><span class="cat__name">ساندوتشات</span></li>
+        <li class="cat"><span class="cat__name">مشروبات</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="close" id="place">
+    <div class="wrap close__grid">
+      <figure class="close__media">
+        <img src="assets/img/sign.jpg" width="560" height="1244"
+             alt="لافتة سافا المضيئة على واجهة المكان بالليل.">
+      </figure>
+
+      <div class="close__body">
+        <h2>تعالى في أي وقت</h2>
+        <p class="close__addr">
+          شارع الجمهورية، المشاية، المنصورة
+          <span>بجوار فندق جويل إن</span>
+        </p>
+        <p class="close__hours"><span>المواعيد</span> يوميًا ٩:٠٠ ص – ١١:٣٠ م</p>
+        <button class="btn" type="button" data-demo aria-describedby="order-note">اطلب على واتساب</button>
+        <p class="note note--ink" id="order-note">زر تجريبي — مش مربوط بأي رقم.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <img class="foot__logo" src="assets/img/sava-logo.jpg" width="340" height="441" alt="لوجو سافا">
+    <p class="foot__facts">شارع الجمهورية، المشاية، المنصورة · يوميًا ٩:٠٠ ص – ١١:٣٠ م</p>
+    <p class="foot__note">نموذج تصميم مقترح - لم يُنشر بواسطة الكافيه</p>
+  </div>
+</footer>
+
+<div class="toast" id="demo-toast" role="status" aria-live="polite"></div>
+
+<script>
+  (function () {
+    var toast = document.getElementById('demo-toast');
+    var msg = 'ده نموذج تصميم — مفيش رقم حقيقي ورا الزر.';
+    var timer;
+    document.querySelectorAll('[data-demo]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        toast.textContent = msg;
+        requestAnimationFrame(function () { toast.classList.add('is-on'); });
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          toast.classList.remove('is-on');
+          timer = setTimeout(function () { toast.textContent = ''; }, 220);
+        }, 5000);
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
